@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nearest Police Station </title>
+    <link rel="stylesheet" href="css/safetyhub.css">
+</head>
+<body>
+    <header>
+        <button class="hamburger" onclick="toggleMenu()">&#9776;</button>
+        <nav id="navbar">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="hugging.html">Report Incident</a></li>
+                <li><a href="emergency.html">Emergency Help</a></li>
+                <li><a href="SearchReport.html">Search Report</a></li>
+                <li> <a href="login.html" target="_blank">Validate & Proceed Report</a> </li>
+                <li><a href="https://cdn.botpress.cloud/webchat/v2.2/shareable.html?configUrl=https://files.bpcontent.cloud/2025/01/27/14/20250127140138-4ECR7WEA.json" target="_blank">ChatBot</a></li>
+            </ul>
+            <li> <button class="emergency-btn"><a href="https://all-in-one-sos-dmfhodfcnvbmkzwgt9q37e.streamlit.app/" target="_blank">Emergency SOS Help</a> </button> </li>    
+        </nav>
+        <h1>Find Nearest Police Station</h1>
+        <p>Ensure your safety by locating the nearest police station.</p>
+        <button class="btn" onclick="startTracking()">Find My Location</button>
+    </header>
+    
+    <section id="map-container">
+        <div id="map"></div>
+    </section>
+    
+    <section id="info" class="hidden">
+        <h2>Nearest Police Station</h2>
+        <p id="police">Nearest Police Station: Loading...</p>
+        <button id="navigate-btn" class="btn hidden" onclick="navigate()">Navigate to Police Station</button>
+
+        <h2>Nearest Hospital</h2>
+        <p id="hospital" class="hospital"></p>
+        <button id="navigate-btn2" class="btn hidden" onclick="navigateToHospital()">Navigate to Hospital</button>
+    </section>
+    <a href="https://cdn.botpress.cloud/webchat/v2.2/shareable.html?configUrl=https://files.bpcontent.cloud/2025/01/27/14/20250127140138-4ECR7WEA.json" class="circle-button"></a>
+
+    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBq9FB4ubXk3VBPNVAtowT7Viek43sBgQE&libraries=places"></script>
+    <script src="js/safetyhub.js"></script>
+</body>
+</html>
